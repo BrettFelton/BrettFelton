@@ -21,3 +21,10 @@ Software developer with 10+ years in software engineering and 5+ years building 
 ## Focus
 
 I enjoy building dependable financial systems, improving delivery pipelines, and designing integrations that make complex business flows easier to run and maintain.
+
+
+<!-- ## About Me
+
+I started developing software since my first IT class in grade 10 I have been programming ever since. I started out on delphi and moved over into C# and T-SQL when I went to university, that has been my bread and butter ever since. I have been building production grade fintech solutions for the past 5 years, while working along side mutliple different teams and people. I am currently learning GO and Typescript to broaden my horizons
+
+-->
